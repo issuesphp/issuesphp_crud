@@ -5,7 +5,7 @@
 **IssuesPHP Framework CRUD Example - A lightweight, fast, and expressive PHP framework designed to build both full-featured web applications and microservices without endless configuration - Made in Venezuela**
 
 <p align="center">
-<a href="https://packagist.org/packages/issuesphp/issuesphp_crud"><img src="https://img.shields.io/packagist/dt/issuesphp/issuesphp" alt="Total Downloads"></a>
+<a href="https://packagist.org/packages/issuesphp/issuesphp_crud"><img src="https://img.shields.io/packagist/dt/issuesphp/issuesphp_crud" alt="Total Downloads"></a>
 <a href="https://packagist.org/packages/issuesphp/issuesphp"><img src="https://img.shields.io/packagist/v/issuesphp/framework" alt="Latest Stable Version"></a>
 </p>
 
@@ -21,6 +21,18 @@
 * 🧩 **Minimal Learning Curve:** Predictable structure that any PHP developer can master in minutes.
 
 ---
+
+## Setup
+
+- PHP 8.3 >=
+- PostgreSQL (Or MySQL)
+- [Composer](https://getcomposer.org/)
+
+## Examples
+
+- [API REST](https://github.com/issuesphp/issuesphp_apirest)
+- [SERVICES](https://github.com/issuesphp/issuesphp_gisem)
+
 
 ## 📦 Installation
 
@@ -118,3 +130,10 @@ Want to improve **IssuesPHP** or report a bug?
 ## 📄 License
 
 Distributed under the [MIT](LICENSE) License. See `LICENSE` for more information.
+
+- Follow the IssuesPHP Framework:
+- YouTube: **[youtube.com/@joncastdev](https://youtube.com/@issuesphp)** — Videos every week
+- Twitch: **[twitch.tv/joncastdev](https://twitch.tv/joncastdev)** — Live coding on Mondays, Wednesdays, and Fridays at 9PM UTC
+- LinkedIn: **[linkedin.com/in/joncastdev](https://www.linkedin.com/in/joncastdev)**
+- Instagram: **[instagram.com/joncastdev](https://www.instagram.com/joncastdev)**
+- Tiktok: **[tiktok.com/@joncastdev](https://www.tiktok.com/@joncastdev)**
