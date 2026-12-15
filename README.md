@@ -1,14 +1,12 @@
 <p align="center"><a href="https://issuesphpframework.online/" target="_blank"><img src="https://issuesphpframework.online/public/images/issuesphp_framework_php.png" ></a></p>
 
-# IssuesPHP 🚀
+# IssuesPHP CRUD 🚀
 
-**A lightweight, fast, and expressive PHP framework designed to build both full-featured web applications and microservices without endless configuration - Made in Venezuela**
+**IssuesPHP Framework CRUD Example - A lightweight, fast, and expressive PHP framework designed to build both full-featured web applications and microservices without endless configuration - Made in Venezuela**
 
 <p align="center">
-<a href="https://github.com/issuesphp/issuesphp/actions"><img src="https://github.com/laravel/framework/actions/workflows/tests.yml/badge.svg" alt="Build Status"></a>
-<a href="https://packagist.org/packages/issuesphp/issuesphp"><img src="https://img.shields.io/packagist/dt/issuesphp/issuesphp" alt="Total Downloads"></a>
+<a href="https://packagist.org/packages/issuesphp/issuesphp_crud"><img src="https://img.shields.io/packagist/dt/issuesphp/issuesphp" alt="Total Downloads"></a>
 <a href="https://packagist.org/packages/issuesphp/issuesphp"><img src="https://img.shields.io/packagist/v/issuesphp/framework" alt="Latest Stable Version"></a>
-<a href="https://packagist.org/packages/issuesphp/issuesphp"><img src="https://img.shields.io/packagist/l/issuesphp/framework" alt="License"></a>
 </p>
 
 ---
@@ -29,8 +27,9 @@
 Create a new project directly via Composer:
 
 ```bash
-composer create-project issuesphp/issuesphp nameapp
+composer create-project issuesphp/issuesphp_crud
 cd nameapp
+composer install
 php issues.php
 ```
 
